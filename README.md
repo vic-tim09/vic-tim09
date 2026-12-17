@@ -1,5 +1,5 @@
 # 💫 About Me:
-B.Tech AIML student with a strong interest in software development.<br>Focused on building strong fundamentals, problem-solving skills, and clean coding practices.<br>Consistently learning and working towards real-world development skills step by step.
+B.Tech Artificial Intelligence and Machine Learning student with a strong interest in Machine Learning and Data Science. Skilled in Python, SQL, NumPy, Pandas, and Scikit-learn. Focused on developing practical ML projects, strengthening analytical and problem-solving skills, and continuously learning new technologies to build real-world AI solutions.
 
 
 ## 🌐 Socials:
